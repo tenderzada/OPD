@@ -1,0 +1,24 @@
+# 模型权重 / checkpoint(大文件,绝不进 git)
+*.safetensors
+*.bin
+*.pt
+*.pth
+results/ckpt/
+results/**/ckpt/
+
+# 数据集(可由 prepare_gsm8k.py 重新生成,不进 git)
+data/
+*.parquet
+
+# Python 缓存 / 虚拟环境
+__pycache__/
+*.pyc
+.gkd-venv/
+.venv/
+venv/
+.pytest_cache/
+
+# 系统/编辑器
+.DS_Store
+*.swp
+.ipynb_checkpoints/

@@ -1,0 +1,17 @@
+{
+  "teacher_path": "/mnt/hyperai-public/BetaModels/llava-qwen3-base-0317",
+  "student_path": "/mnt/hyperai-public/BetaModels/llava-qwen3-0_6-base-0327",
+  "train_texts": "/mnt/cloudml-dev-largeml-1/root/largelm-dev1/dl_work/jiaochen/onpolicy_distill_v1/data/gsm8k_train.jsonl",
+  "prompt_template": "/mnt/cloudml-dev-largeml-1/root/largelm-dev1/dl_work/jiaochen/onpolicy_distill_v1/prompt_math.txt",
+  "base_date": "2026-05-27",
+  "lr": 1e-5,
+  "kl_temperature": 1.0,
+  "max_new_tokens": 64,
+  "sample_temperature": 1.0,
+  "resample_every_k_steps": 4,
+  "batch_size_per_gpu": 1,
+  "total_steps": 2,
+  "log_every": 1,
+  "save_dir": "/mnt/cloudml-dev-largeml-1/root/largelm-dev1/dl_work/jiaochen/onpolicy_distill_v1/results/ckpt_smoke",
+  "log_file": "/mnt/cloudml-dev-largeml-1/root/largelm-dev1/dl_work/jiaochen/onpolicy_distill_v1/results/train_log_smoke.jsonl"
+}
